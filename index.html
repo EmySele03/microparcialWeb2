@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>JUEGO DE TRES EN RAYA</title>
+<link rel="stylesheet" href="style.css">
+</head>
+ 
+<body>
+ 
+<div id="menu">
+<h1>TRES EN RAYA</h1>
+ 
+<button onclick="mostrarJuego()">JUGAR</button>
+<button onclick="mostrarInstrucciones()">INSTRUCCIONES</button>
+</div>
+ 
+<div id="juego" class="pantalla">
+ 
+<h2 id="turno">Turno: X</h2>
+ 
+<div id="tablero">
+ 
+<div class="celda" data-index="0"></div>
+<div class="celda" data-index="1"></div>
+<div class="celda" data-index="2"></div>
+ 
+<div class="celda" data-index="3"></div>
+<div class="celda" data-index="4"></div>
+<div class="celda" data-index="5"></div>
+ 
+<div class="celda" data-index="6"></div>
+<div class="celda" data-index="7"></div>
+<div class="celda" data-index="8"></div>
+ 
+</div>
+ 
+<button onclick="reiniciar()">Reiniciar</button>
+<button onclick="volverMenu()">Menú</button>
+ 
+<p id="mensaje"></p>
+ 
+</div>
+ 
+<div id="instrucciones" class="pantalla">
+ 
+<h2>Instrucciones</h2>
+ 
+<p>• Dos jugadores participan (X y O)</p>
+<p>• Cada jugador coloca su símbolo por turnos</p>
+<p>• Gana quien forme tres en línea</p>
+<p>• Puede ser horizontal, vertical o diagonal</p>
+ 
+<button onclick="volverMenu()">Volver</button>
+ 
+</div>
+ 
+<script src="script.js"></script>
+ 
+</body>
+</html>
