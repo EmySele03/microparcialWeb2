@@ -46,3 +46,98 @@ cursor:pointer;
 .pantalla{
 display:none;
 }
+/* ----- DISEÑO AZUL MODERNO ----- */
+
+/* fondo con degradado */
+body{
+background: linear-gradient(135deg,#dbe9ff,#bcd2ff,#9bbcff);
+font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+color:#1a2a4a;
+}
+
+/* título principal */
+h1{
+font-size:48px;
+font-weight:700;
+letter-spacing:3px;
+color:#1f3b73;
+text-shadow:2px 2px 6px rgba(0,0,0,0.15);
+}
+
+/* subtítulo turno */
+#turno{
+font-size:22px;
+font-weight:600;
+color:#274c9b;
+margin-bottom:10px;
+}
+
+/* botones modernos */
+button{
+background:linear-gradient(145deg,#4a7cff,#2f5ed7);
+color:white;
+border:none;
+border-radius:10px;
+padding:12px 24px;
+font-size:16px;
+font-weight:600;
+letter-spacing:1px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+transition:all 0.25s ease;
+}
+
+button:hover{
+background:linear-gradient(145deg,#5d8cff,#3d6ff0);
+transform:scale(1.05);
+box-shadow:0 6px 14px rgba(0,0,0,0.25);
+}
+
+/* tablero */
+#tablero{
+background:rgba(255,255,255,0.4);
+padding:20px;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* casillas */
+.celda{
+border-radius:10px;
+border:2px solid #2c4da7;
+background:linear-gradient(145deg,#ffffff,#e6eeff);
+font-weight:bold;
+color:#1f3b73;
+transition:all 0.2s ease;
+}
+
+/* efecto al pasar mouse */
+.celda:hover{
+background:linear-gradient(145deg,#e1eaff,#cbdcff);
+transform:scale(1.05);
+}
+
+/* mensaje ganador */
+#mensaje{
+font-size:24px;
+font-weight:700;
+color:#1b3a8a;
+margin-top:15px;
+text-shadow:1px 1px 4px rgba(0,0,0,0.15);
+}
+
+/* caja instrucciones */
+#instrucciones{
+background:rgba(255,255,255,0.45);
+padding:20px;
+border-radius:15px;
+width:350px;
+margin:auto;
+box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+#instrucciones p{
+font-size:16px;
+font-weight:500;
+color:#233d7b;
+margin:8px 0;
+}
